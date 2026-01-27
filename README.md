@@ -1,10 +1,14 @@
 # Hi there 👋
 My name is Truman and I am a 4th year Computer Science Major at Simon Fraser University.
 
+I am currently working as a Junior Software Developer at Simon Fraser University Research Intellegence
+
+<!---
 ## ✏️ I'm currently studying ... 
 - Geometric Modelling in Computer Graphics CMPT 464 @ SFU
 - Intellegent Systems CMPT 417 @ SFU
 - Computational Biology CMPT 441 @ SFU
+--->
 
 ## 💻 I'm currently working on ...
 - A Musical Notation Optical Mark Recognition (OMR) Tool for Jianpu. Check it out [here!](https://github.com/Trumanchho/omr-jianpu-melody-generator)
