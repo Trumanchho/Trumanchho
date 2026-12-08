@@ -1,7 +1,8 @@
 # Hi there 👋
 My name is Truman and I am a 4th year Computer Science Major at Simon Fraser University.
 
-I am currently working as a Junior Software Developer at Simon Fraser University Research Intellegence
+# Experience 
+- Junior Software Developer at Simon Fraser University Research Intellegence (Jan 2026 - Aug 2026)
 
 <!---
 ## ✏️ I'm currently studying ... 
